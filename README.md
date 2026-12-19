@@ -36,8 +36,14 @@ A code editor as a function of you. Period: 2π. Amplitude: yes.
 
 ### Installation
 
+Install the Windows app with the installer in `dist/sin-editor-setup-<version>.exe`. It installs to Program Files, adds Start Menu and desktop shortcuts, adds `sin` to PATH, and includes an uninstaller.
+
 ```bash
-npm install sin-editor
+npm install
+npm run dist:win   # build the Windows installer
+npm run dist:linux # build AppImage and deb on Linux
+npm run dist:mac   # build dmg on macOS
+npm start          # run from source
 ```
 
 ## Keyboard Shortcuts
